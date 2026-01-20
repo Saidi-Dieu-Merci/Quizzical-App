@@ -1,0 +1,123 @@
+* {
+    box-sizing: border-box;
+}
+
+body, #root {
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    width: 100dvw;
+    height: 100dvh;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    color: #293264;
+    font-family: Karla sans-serif;
+}
+
+
+button {
+    background-color: #4D5B9E;
+    color: #F5F7FB;
+    font-family: Inter sans-serif;
+    cursor: pointer;
+    padding: 0 1em;
+    border-style: none;
+    border-radius: 1em;
+}
+
+
+main.home-page {
+    background-image: url("/Images/intro-background.png");
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+}
+
+main.home-page > h1 {
+    font-size: 2em;
+    font-weight: bold;
+    margin: 0;
+}
+
+main.home-page > p {
+    font-family: Inter sans-serif;
+    text-align: center;
+}
+
+main.home-page button {
+    width: 193px;
+    height: 52px;
+}
+
+
+main.game-page {
+    background-image: url("/Images/game-background.png");
+    padding: 25px 55px
+}
+
+main.game-page > section {
+    border-bottom: 1px solid #DBDEF0;
+    padding-bottom: 1em;
+    font-weight: 600;
+}
+
+main.game-page .answers {
+    display: flex;
+    gap: 1em;
+}
+
+main.game-page .answers > button {
+    background-color: transparent;
+    color: #293264;
+    border: 1px solid #4D5B9E;
+    border-radius: 8px;
+    font-family: Inter sans-serif;
+    font-size: 0.7em;
+    min-height: 2em;
+    min-width: 65px;
+}
+
+main.game-page .answers > button.selected {
+    background-color: #D6DBF5;
+    border: none;
+}
+
+main.game-page .answers > button.valid {
+    background-color: #94D7A2;
+    border: none;
+}
+
+main.game-page .answers > button.invalid {
+    opacity: 0.5;
+}
+
+main.game-page .answers > button.selected.invalid {
+    background-color: #F8BCBC;
+}
+
+main.game-page footer {
+    margin-top: 1em;
+    align-self: center;
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    font-weight: bold;
+}
+
+main.game-page footer > button {
+    height: 30px;
+    min-width: 105px;
+    font-size: 0.8em;
+    border-radius: 10px;
+}
+
+main.game-page button.check-answers {
+    height: 35px;
+    min-width: 120px;
+    font-size: 0.7em;
+    font-weight: 600;
+}
